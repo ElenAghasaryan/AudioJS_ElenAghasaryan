@@ -129,6 +129,7 @@ function pre(){
 function muted(){
     let mute = document.getElementById("mute")
     if(song.muted){
+        //
         song.muted = false
         mute.src = "images/volume.png"
     }else{
