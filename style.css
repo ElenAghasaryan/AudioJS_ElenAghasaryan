@@ -1,0 +1,162 @@
+html,
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.main{
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+    width: 100%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjazSFLs2a-Gho65bn1M0mDGtP6IDCOylw2ZFmsYRPPA&s=10");
+    background-size: cover;
+    filter: blur(8px);
+    background-position-y: 50%;
+    background-position-x: 50%;
+}
+
+
+.player{
+    background-color: rgba(72, 25, 72, 0.5);
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    height: 350px;
+    width: 300px;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 4px, 10px, 10px;
+
+}
+
+
+
+.row1{
+    height: 40%;
+    width: 100%;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyS0jKhQUI6j_eUfOSkJPU1KTBTxJKN4vPgcXvBKES5w&s=10");
+    background-size: cover;
+    background-position-y: 35%;
+
+}
+
+#songTitle{
+    width: 100%;
+    height: 10%;
+    text-align: center;
+    font-family: monospace;
+    font-size: 18px;
+    color: rgb(15, 79, 122);
+
+}
+
+.row2{
+    width: 100%;
+    height: 50%;
+    background-color: rgba(16, 0, 0, 0.442)
+}
+
+.play{
+    width: 100%;
+    height: 20%;
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+}
+
+#pre{
+    height: 25px;
+    width: 25px;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+#play{
+    height: 35px;
+    width: 35px;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+
+#next{
+    height: 25px;
+    width: 25px;
+    background-size: cover;
+    margin-top: 20px;
+}
+
+.seek-bar{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.handle{
+    width: 80%;
+    height: 5px;
+    background: linear-gradient(to right, #042b5c 0%, #310449 100%);
+    border-radius: 25px;
+}
+
+#fill{
+    height: 8px;
+    width: 2px;
+    border-radius: 25px;
+    background-color: lightblue;
+    z-index: 999;
+    margin-top: -1.5px;
+    margin-left: -1.5px;
+}
+
+#currentTime{
+    width: 50%;
+    height: 1005;
+    margin-left: 35px;
+    margin-top: -25px;
+    color: rgb(76, 75, 97)
+}
+
+.mute{
+    height: 40%;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.muteBottons{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 10px;
+}
+
+#decrease{
+    height: 15px;
+    width: 15px;
+    background-size: cover;
+    margin: 5px;
+}
+
+#increase{
+    height: 15px;
+    width: 15px;
+    background-size: cover;
+    margin: 5px;
+}
+
+#mute{
+    height: 30px;
+    width: 30px;
+    background-size: cover;
+    margin: 5px;
+}
