@@ -24,7 +24,7 @@ var data = {
         "music/Manu Chao - Me Gustas Tu.mp3",
         "music/Shakira - Time For Africa.mp3",
         "music/Jiandro - Where is my husband! Raye.mp3"
-    ],
+    ] ,
     
     
     poster: [
